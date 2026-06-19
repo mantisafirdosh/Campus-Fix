@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Remix: CampusFix",
+  "description": "Campus maintenance and service operations ticketing platform for technicians and faculty.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
